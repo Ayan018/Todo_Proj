@@ -21,11 +21,5 @@ A simple and efficient Todo application built using React.js that allows users t
 
 ---
 
-## 📦 Installation
 
-```bash
-git clone https://github.com/Ayan018/Todo_Proj.git
-cd Todo_Proj
-npm install
-npm run dev
 
